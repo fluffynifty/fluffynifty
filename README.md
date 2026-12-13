@@ -6,14 +6,7 @@
 ```
 # hi, i'm nifty :3
 
-> just a silly dragon/dog who makes silly software
+> just a dumb dragon/dog who makes something usless
 
 - 🐾 Furry
 - 💻 Learning to code
-- ⛏️ Minecraft enjoyer
-
-## what i do
-
-- 🧸 cute little plugins for minecraft
-- 🐕 random silly projects
-- 🛠️ things that probably didn't need to exist
